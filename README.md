@@ -1,6 +1,8 @@
 # Syed Shail Suheb — Portfolio
 
-A responsive, static portfolio site for software engineering roles, with interests in AI and cybersecurity. It uses plain HTML, CSS and JavaScript, with no build step or runtime dependencies.
+A responsive, static portfolio site for software and AI engineering roles. It uses plain HTML, CSS and JavaScript, with no build step or runtime dependencies. It has a dark theme by default and a light theme toggle (remembered per browser).
+
+When you change `styles.css` or `script.js`, bump the `?v=` number on their links in `index.html` so visitors don't get a cached copy.
 
 ## Preview locally
 
@@ -14,7 +16,7 @@ Then open <http://localhost:8000>. You can also open `index.html` directly, thou
 
 ## Publish
 
-Upload this directory, including `index.html`, `styles.css`, `theme.css`, `project-links.js`, `script.js` and `Shail-Resume.pdf`, to any static host such as GitHub Pages, Netlify or Cloudflare Pages. No build command is needed. The site uses Google Fonts when an internet connection is available and falls back to local fonts otherwise. Before publishing, add your real URLs in `project-links.js`: set each project’s `demo` and `source` values to full `https://` URLs. Those links appear automatically on the project card and case study; leave a value empty until it is ready.
+Upload this directory, including `index.html`, `styles.css`, `project-links.js`, `script.js`, `images/` and `Shail-Resume.pdf`, to any static host such as GitHub Pages, Netlify or Cloudflare Pages. No build command is needed. The site uses Google Fonts when an internet connection is available and falls back to local fonts otherwise. Before publishing, add your real URLs in `project-links.js`: set each project’s `demo` and `source` values to full `https://` URLs. Those links appear automatically on the project card and case study; leave a value empty until it is ready.
 
 ## Content notes
 
