@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -216,6 +216,15 @@
             <div class="card-actions"><button class="link-btn" type="button">Case study <span aria-hidden="true">→</span></button><div class="project-links" hidden><a data-project-link="valuation.source" target="_blank" rel="noreferrer" hidden>Source ↗</a></div></div>
           </article>
 
+          <article class="card project-card reveal" data-project="banking">
+            <div class="card-top"><p class="mono">NLP · PyTorch</p><span class="badge">Held-out test</span></div>
+            <div class="card-metric"><b>73.7%</b><span>of messages auto-answered at 99% accuracy (baseline 54.8%)</span></div>
+            <h3>Banking Intent Classifier</h3>
+            <p>Routes real banking customer messages to 77 support intents with a fine-tuned DistilBERT, and decides which ones are safe to answer automatically. 93.0% test accuracy.</p>
+            <div class="tags"><span>PyTorch</span><span>DistilBERT</span><span>Calibration</span><span>scikit-learn</span></div>
+            <div class="card-actions"><button class="link-btn" type="button">Case study <span aria-hidden="true">→</span></button><div class="project-links" hidden><a data-project-link="banking.source" target="_blank" rel="noreferrer" hidden>Source ↗</a></div></div>
+          </article>
+
           <article class="card card-cta reveal">
             <div class="card-top"><p class="mono">Hackathon · Team Visionary</p><span class="badge badge-gold">2nd place</span></div>
             <div class="card-metric"><b>AED 30k</b><span>prize · Dubai Airports hackathon 2026</span></div>
@@ -312,7 +321,7 @@
           <div class="skill-search"><span aria-hidden="true">⌕</span><input id="skill-search" type="search" placeholder="Filter skills — try “retrieval”, “Python”, “cloud”" autocomplete="off" /></div>
           <div class="skill-groups">
             <div class="skill-group"><h3 class="mono">Programming</h3><div><i data-skill="python">Python</i><i data-skill="typescript">TypeScript</i><i data-skill="javascript">JavaScript</i><i data-skill="java">Java</i><i data-skill="c++">C++</i><i data-skill="sql">SQL</i></div></div>
-            <div class="skill-group"><h3 class="mono">AI / Machine learning</h3><div><i data-skill="machine learning">Machine Learning</i><i data-skill="scikit-learn">Scikit-learn</i><i data-skill="tensorflow">TensorFlow</i><i data-skill="nlp">NLP</i><i data-skill="llms">LLMs</i><i data-skill="rag retrieval augmented generation">RAG</i><i data-skill="embeddings">Vector Embeddings</i><i data-skill="semantic search retrieval">Semantic Search</i><i data-skill="faiss">FAISS</i><i data-skill="random forest">Random Forest</i><i data-skill="k-means">K-Means</i><i data-skill="pandas">Pandas</i><i data-skill="numpy">NumPy</i></div></div>
+            <div class="skill-group"><h3 class="mono">AI / Machine learning</h3><div><i data-skill="machine learning">Machine Learning</i><i data-skill="pytorch">PyTorch</i><i data-skill="hugging face transformers">Hugging Face Transformers</i><i data-skill="scikit-learn">Scikit-learn</i><i data-skill="tensorflow">TensorFlow</i><i data-skill="nlp">NLP</i><i data-skill="llms">LLMs</i><i data-skill="rag retrieval augmented generation">RAG</i><i data-skill="embeddings">Vector Embeddings</i><i data-skill="semantic search retrieval">Semantic Search</i><i data-skill="faiss">FAISS</i><i data-skill="random forest">Random Forest</i><i data-skill="k-means">K-Means</i><i data-skill="pandas">Pandas</i><i data-skill="numpy">NumPy</i></div></div>
             <div class="skill-group"><h3 class="mono">AI engineering</h3><div><i data-skill="recommendation systems">Recommendation Systems</i><i data-skill="ml ranking">ML Ranking</i><i data-skill="prompt engineering">Prompt Engineering</i><i data-skill="vector databases">Vector Databases</i><i data-skill="llm integration">LLM Integration</i><i data-skill="model evaluation">Model Evaluation</i><i data-skill="langchain">LangChain</i></div></div>
             <div class="skill-group"><h3 class="mono">Backend / Data</h3><div><i data-skill="flask">Flask</i><i data-skill="fastapi">FastAPI</i><i data-skill="node.js">Node.js</i><i data-skill="express.js">Express.js</i><i data-skill="rest apis">REST APIs</i><i data-skill="api design">API Design</i><i data-skill="postgresql">PostgreSQL</i><i data-skill="mongodb">MongoDB</i><i data-skill="redis">Redis</i><i data-skill="firebase">Firebase</i><i data-skill="chromadb">ChromaDB</i></div></div>
             <div class="skill-group"><h3 class="mono">Engineering practice</h3><div><i data-skill="system design">System Design</i><i data-skill="resilience">Service Resilience</i><i data-skill="testing">Testing</i><i data-skill="data analysis">Data Analysis</i><i data-skill="data visualization">Data Visualization</i><i data-skill="exploratory data analysis">Exploratory Analysis</i></div></div>
@@ -347,7 +356,7 @@
   <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Syed Shail Suheb</span><span class="mono">Dubai, UAE</span><a href="#home">Back to top ↑</a></div></footer>
 
   <dialog class="case-modal" aria-labelledby="case-title"><button class="modal-close" type="button" aria-label="Close case study">×</button><div class="modal-content"></div></dialog>
-  <script src="project-links.js?v=3"></script>
-  <script src="script.js?v=3"></script>
+  <script src="project-links.js?v=4"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

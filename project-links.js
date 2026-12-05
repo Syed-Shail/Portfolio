@@ -10,5 +10,6 @@ window.projectLinks = {
   retail: { demo: "", source: "https://github.com/Syed-Shail/online-retail-lab" },
   reliability: { demo: "", source: "https://github.com/Syed-Shail/api-reliability-lab" },
   valuation: { demo: "", source: "https://github.com/Syed-Shail/uae-car-valuation-lab" },
-  sckrapi: { demo: "", source: "https://github.com/Syed-Shail/sckrAPI" }
+  sckrapi: { demo: "", source: "https://github.com/Syed-Shail/sckrAPI" },
+  banking: { demo: "", source: "https://github.com/Syed-Shail/banking-intent-classifier" }
 };

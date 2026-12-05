@@ -312,7 +312,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .card > p:not(.mono) { margin-top: 10px; color: var(--text-2); font-size: .95rem; }
 .card .tags { margin-top: 18px; }
 .card .card-actions { padding-top: 22px; }
-.card-cta { cursor: default; background: linear-gradient(160deg, var(--accent-soft), transparent 60%), var(--surface); border-style: dashed; border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.card-cta { grid-column: 1 / -1; cursor: default; background: linear-gradient(160deg, var(--accent-soft), transparent 60%), var(--surface); border-style: dashed; border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
 .card-cta .card-top .mono { color: var(--accent); }
 .card-cta h3 { font-size: 1.3rem; }
 .card-cta .link-btn { margin-top: auto; padding-top: 22px; }
